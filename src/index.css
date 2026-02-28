@@ -1,0 +1,515 @@
+html {
+  font-family: Tahoma;
+}
+body {
+  background: grey;
+}
+
+main {
+  width: 95dvw;
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.calculator-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: black;
+  width:25dvw;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid grey;
+  box-shadow: 1px 1px 10px 1px black;
+}
+
+.container-header {
+  width: 98%;
+  background: rgb(256, 256, 256, 25%);
+  border-bottom: 1px solid black;
+  border-radius: 20px;
+  margin-top: 10px;
+  height: 16dvh;
+}
+
+#result{
+  color: white;
+  font-size: 20px;
+  text-align: end;
+  margin-right: 1em;
+}
+
+#display {
+  text-align: end;
+  color: #b8b814;
+  font-size: 20px;
+  margin-right: 1em;
+}
+
+.btns {
+   display: flex;
+   flex-direction: column;
+   margin: 6px 0;
+}
+
+.first-col, .second-col, .third-col, .fourth-col, .fifth-col {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+button {
+  width:5em;
+  height: 5em;
+  background: #a0a0a0;
+  font-size: 16px;
+  border: 1px solid white;
+  color: white;
+  border-radius: 20px;
+}
+
+button:hover {
+cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+
+#clear {
+background: #8b0000;
+ width: 10em;
+}
+
+#equals {
+  width:10em;
+  background: #084d6e;
+}
+
+
+#divide, #multiply, #add, #subtract, #backspace {
+  background: #666666;
+}
+
+.author-area {
+  width:inherit;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap:1em;
+}
+
+.link {
+  color:#084d6e;
+}
+
+.p, .link {
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Media Query para telas mobile em pé ou telas finas */
+
+@media (max-width:400px) {
+
+  .calculator-container {
+  width: 56dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:410px) and (max-width:500px) {
+
+
+
+   .calculator-container {
+  width: 50dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:501px) and (max-width:699px) {
+
+    main {
+    height: 130dvh;
+  }
+
+   .calculator-container {
+  width: 38dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:700px) and (max-width:820px) {
+
+    .calculator-container {
+  width: 26dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+
+@media (min-width:850px) and (max-width:853px) {
+
+    .calculator-container {
+  width: 25dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:854px) and (max-width:912px) {
+
+    .calculator-container {
+  width: 23dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:1000px) and (max-width:1099px) {
+
+    .calculator-container {
+    width: 33dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+}
+
+/* Media Query para telas deitadas ou telas grandes (tablets, notebooks) */
+
+@media (max-width:700px) and (orientation: landscape) {
+   main {
+    height: 130dvh;
+  }
+  
+  .calculator-container {
+  width: 30dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width: 720px) and (max-width:720px) and (orientation: landscape) {
+  
+ main {
+    height: 130dvh;
+  }
+
+  .calculator-container {
+  width: 29dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width: 730px) and (max-width:800px) and (orientation: landscape) {
+ 
+  main {
+    height: 130dvh;
+  }
+
+  .calculator-container {
+  width: 28dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:800px) and (max-width:830px) and (orientation: landscape) {
+
+  main {
+    height: 140dvh;
+  }
+
+  .calculator-container {
+  width: 26dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+} 
+}
+@media (min-width:831px) and (max-width:900px) and (orientation: landscape) {
+    .calculator-container {
+  width: 24dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:901px) and (max-width:999px) {
+
+    .calculator-container {
+  width: 22dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+#display, #result {
+  font-size: 15px;
+}
+.btns {
+  margin-bottom: 5px;
+}
+#clear, #equals {
+  width: 6em;
+}
+
+button {
+ width: 3em;
+ height: 3em;
+}
+}
+
+@media (min-width:1100px) and (max-width:1199px){
+
+    .calculator-container {
+  width: 28dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+}
+
+@media (min-width:1300px) {
+
+    .calculator-container {
+  width: 25dvw;
+} 
+
+.container-header {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+}
